@@ -1,0 +1,60 @@
+{
+  "couple": {
+    "firstName": "Ananya",
+    "secondName": "Arjun",
+    "ampersand": "&",
+    "blessing": "With the blessings of our families",
+    "invitationLine1": "We invite you to celebrate",
+    "invitationLine2": "our wedding"
+  },
+  "wedding": {
+    "dateTime": "2027-02-12T17:30:00+05:30",
+    "dateLong": "Friday, 12 February 2027",
+    "dateShort": "12 · 02 · 2027",
+    "weekday": "Friday",
+    "time": "5:30 PM",
+    "city": "Udaipur",
+    "dateCaps": "12 FEBRUARY 2027"
+  },
+  "venue": {
+    "name": "The Leela Palace",
+    "area": "Lake Pichola",
+    "city": "Udaipur",
+    "description": "Sacred pheras by the lake at sunset, followed by a royal dinner under the stars.",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Leela%20Palace%2C%20Lake%20Pichola%2C%20Udaipur%2C%20Rajasthan%20313001",
+    "mapLabel": "View on map"
+  },
+  "countdown": {
+    "eyebrow": "Until we gather",
+    "heading": "The day is drawing near"
+  },
+  "story": {
+    "eyebrow": "A little of our story",
+    "headingFirstLine": "Two lives, one",
+    "headingSecondLine": "beautiful journey",
+    "paragraphs": [
+      "We met at a friend's Diwali party in Mumbai, two strangers sharing a plate of jalebis on a crowded terrace.",
+      "One conversation became chai at midnight, monsoon drives along Marine Drive and a hundred little adventures together.",
+      "Somewhere between the rangoli and the fireworks, we found our favourite place: by each other's side.",
+      "With the blessings of our families, we are ready to take our seven vows, for this lifetime and the next."
+    ]
+  },
+  "celebration": {
+    "eyebrow": "Pheras & reception",
+    "heading": "The Celebration"
+  },
+  "closing": {
+    "eyebrow": "Until we meet",
+    "messageFirstLine": "We can't wait",
+    "messageSecondLine": "to celebrate with you."
+  },
+  "branding": {
+    "footerPrefix": "Made with",
+    "designer": "Swara",
+    "instagramUrl": "https://www.instagram.com/swara_designss_/"
+  },
+  "artwork": {
+    "hero": "/assets/blended_var_1_single_nilavilakku_lotus_pond.jpeg",
+    "sharePreview": "/assets/kerala_invitation_landscape_preview_1200x630.jpeg"
+  }
+}
