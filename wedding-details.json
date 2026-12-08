@@ -14,7 +14,10 @@
     "weekday": "Friday",
     "time": "5:30 PM",
     "city": "Udaipur",
-    "dateCaps": "12 FEBRUARY 2027"
+    "dateCaps": "12 FEBRUARY 2027",
+    "muhurthamLabel": "Muhurtham",
+    "muhurthamStart": "10:00 AM",
+    "muhurthamEnd": "10:10 AM"
   },
   "venue": {
     "name": "The Leela Palace",

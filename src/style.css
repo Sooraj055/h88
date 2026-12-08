@@ -24,3 +24,23 @@
 .hero .text-button{font-size:8px;padding-top:8px}
 .hero-caption{max-width:min(88vw,520px);margin:12px auto 0}
 @media(max-width:760px){.open-screen{grid-template-columns:none;grid-template-rows:none}.open-art{height:auto;width:min(90vw,calc(100svh * .558));min-height:0}.open-copy{width:min(78vw,calc(100svh * .43));padding:8px}.open-names{font-size:clamp(30px,8vw,44px);margin:8px 0}.open-cta{margin-top:10px;padding-top:6px}.hero{padding:13px 12px 15px}.hero-art{width:min(92vw,calc(100svh * .558));height:auto;min-height:0;max-height:none}.hero-paper{width:80%;height:58%;padding:10px 12px}.hero h1{font-size:clamp(34px,9vw,48px);margin:8px 0}.hero-invite{font-size:14px;margin-bottom:8px}.hero-date{font-size:7px;letter-spacing:.06em}.hero-place{font-size:12px;margin:5px 0 7px}.hero-caption{max-width:min(92vw,520px)}}
+
+.day-time-muhurtham{min-height:72svh;display:grid;place-items:center;padding:clamp(24px,5vw,60px) 0;background:#f5eedc;overflow:hidden}
+.day-time-art{position:relative;display:block;width:min(100%,1200px);height:auto;aspect-ratio:1200 / 630;margin:0}.day-time-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.day-time-copy{position:absolute;top:49%;left:50%;transform:translate(-50%,-50%);width:47%;height:66%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2%;color:var(--green)}.day-time-copy .eyebrow{font-size:clamp(8px,1vw,11px);letter-spacing:.18em;color:var(--brown)}.day-time-date{font:clamp(16px,2.1vw,26px)/1.25 var(--serif);margin:7px 0 15px;color:var(--green)}.day-time-rule{width:38px;height:1px;background:var(--gold);margin:0 0 13px}.day-time-time{font:clamp(15px,1.9vw,23px)/1.2 var(--serif);margin:7px 0 0;color:var(--green)}
+@media(max-width:760px){.day-time-muhurtham{min-height:60svh;padding:24px 0}.day-time-art{width:100%}}
+
+/* Celebration: portrait crop of the supplied wedding platform, with venue copy centered. */
+.venue-panel{grid-template-columns:1.1fr .9fr;min-height:560px}
+.venue-text{display:flex;flex-direction:column;align-items:center;text-align:center}
+.venue-text>p:not(.venue-date){max-width:380px}
+.venue-art{height:100%;min-height:560px;overflow:hidden}
+.venue-art img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+@media(max-width:760px){.venue-panel{grid-template-columns:1fr;min-height:0}.venue-text{padding:34px 28px}.venue-art{height:auto;min-height:0;max-height:none;aspect-ratio:9 / 10}.venue-art img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}}
+
+/* The Celebration venue copy remains in the single scrolling invitation, centered without a venue image. */
+.venue-panel{display:block;max-width:720px;min-height:0;margin-inline:auto}
+.venue-text{display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(36px,6vw,72px)}
+.venue-text>p:not(.venue-date){max-width:420px}
+.venue-date{text-align:center}
+.map-link{align-self:center}
+@media(max-width:760px){.venue-panel{display:block;min-height:0}.venue-text{padding:36px 26px}}
